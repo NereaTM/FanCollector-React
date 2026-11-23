@@ -141,7 +141,3 @@ npm run test:e2e
 ```
 Requiere que el backend esté corriendo. Los tests E2E comprueban flujos de autenticación completos desde el navegador  
 Los resultados se guardan en `test-results/` y el informe visual en `playwright-report/index.html`
-
-
----
-Proyecto escolar de DAM Curso 2025–2026
