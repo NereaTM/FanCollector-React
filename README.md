@@ -13,7 +13,23 @@ Interfaz web para gestionar colecciones de items coleccionables (figuras, cartas
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
+## Funcionalidades
+
+- Gestión de colecciones públicas y privadas e ítems coleccionables.
+- Colecciones reutilizables como plantillas y seguimiento individual de los ítems de cada usuario.
+- Búsqueda por nombre, categoría, creador y disponibilidad como plantilla.
+- Registro, inicio de sesión y gestión del perfil.
+- Navegación protegida por autenticación y roles de usuario, moderador y administrador.
+- Subida de imágenes con previsualización.
+- Formularios de contacto y newsletter mediante EmailJS.
+- Interfaz responsive con componentes reutilizables y estilos CSS propios.
+  
 ## Requisitos previos
 Antes de ejecutar el proyecto, asegúrate de tener instalado:
 - **Node.js 18+** [Descargar aquí](https://nodejs.org/)
@@ -141,3 +157,10 @@ npm run test:e2e
 ```
 Requiere que el backend esté corriendo. Los tests E2E comprueban flujos de autenticación completos desde el navegador  
 Los resultados se guardan en `test-results/` y el informe visual en `playwright-report/index.html`
+
+## Contenedores y despliegue
+
+- Dockerfile multietapa: compilación con Node.js y publicación de los archivos estáticos con NGINX.
+- Configuración de NGINX para permitir la navegación directa a las rutas de React.
+- Manifiestos de Kubernetes para el Deployment y el Service LoadBalancer.
+- Workflow de GitHub Actions que construye la imagen, la publica en Docker Hub y aplica el Deployment en Amazon EKS.
